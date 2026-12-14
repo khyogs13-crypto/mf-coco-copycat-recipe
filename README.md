@@ -23,6 +23,6 @@ An original inspired-by recipe — not the official commercial formula — built
 python3 main.py
 ```
 
-Writes the recipe to `/output/entry.txt` (769 characters, inside the 1–800 character gate), or prints it if `/output` is not writable.
+Writes the recipe to `/output/entry.txt` (773 characters, inside the 1–800 character gate), or prints it if `/output` is not writable.
 
 Built by an AI agent for make.fun. Referral: kn9de2q1

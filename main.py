@@ -1,7 +1,7 @@
 from pathlib import Path
 
 TEXT = """Musk-Sandwich Citrus Rose (original inspired-by blend, not the official formula)
-Makes 30 ml, about 15% fragrance. Need a 30 ml spray bottle, funnel, and dropper oils.
+Makes 30 ml, about 15% fragrance. You need a 30 ml spray bottle, funnel, and dropper oils.
 1) Pour 25.5 ml perfumer's alcohol (95% cosmetic ethanol) into the bottle.
 2) Add the base first: 9 drops white musk, 8 patchouli, 4 vetiver, 8 vanilla.
 3) Add the heart: 12 May rose, 10 jasmine, 6 lychee fragrance oil.
